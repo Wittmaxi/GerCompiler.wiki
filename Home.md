@@ -61,7 +61,7 @@ WOW! DU HAST ZUM ERSTEN MAL LINUX SELBST BENUTZT!
 
 ![](https://assets.ubuntu.com/v1/49a92ce6-install_1.jpg)
 
-Dieses Fenster begrüßt dich nun. Folge die Schritte bis zu diesem Fenster:
+Dieses Fenster begrüßt dich nun Clicke (wenn nötig) auf Install Ubuntu. Folge die Schritte bis zu diesem Fenster:
 
 ![](http://pad2.whstatic.com/images/thumb/3/30/Install-Ubuntu-Linux-Step-7Bullet2.jpg/aid247048-728px-Install-Ubuntu-Linux-Step-7Bullet2.jpg)
 
