@@ -11,7 +11,7 @@ anfang
 ende
 ```
 
-#Schnelle Erklärung
+##Schnelle Erklärung
 
 ###Zeile 1
 In der ersten Zeile siehst du einen Kommentar. Kommentare gehören zu den WICHTIGSTEN Befehlen in der Informatik, da sie
