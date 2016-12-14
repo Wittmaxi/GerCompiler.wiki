@@ -12,7 +12,7 @@ Davor musst man seinen Computer mit Stromsignalen programmieren. Das war natürl
 Klar gibt es das! Eine Liste davon:
 
 1) Binär (sehr unleserlich)
-2) Assembler (basiert auf Assembler)
+2) Assembler (basiert auf Binär)
 3) Interpretiert Sprachen (ist, gerade bei Graphikausführungen, langsamer. Java ist ein Beispiel für eine 
 interpretierte Sprache)
 
