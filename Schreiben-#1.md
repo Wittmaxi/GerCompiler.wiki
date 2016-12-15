@@ -46,8 +46,19 @@ Jetzt nochmal in langsam und ausführlich:
 
 schreiben kann
 
-TEXTE: Texte die zwischen zwei Hochstrichen stehen
+__TEXTE: Texte die zwischen zwei Hochstrichen stehen__
 
+"Das hier ist ein Text"
+
+__Variablen: Hast du zwar noch nicht gelernt, aber so kann man mit Variablen umgehen__
+
+variable //enthält den Wert der Variable
+
+__Text-Steuerzeichen: Verändern den Text__
+
+bisher gibt es:
+
+nzeile: fügt einen Zeilenumbruch ein.
 
 
 
