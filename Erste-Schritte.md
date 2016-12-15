@@ -43,7 +43,7 @@ In einem Programmblock kannst du Programmcode schreiben, der ausgeführt wird, w
 
 Wenn sie programmieren, haben deine Eltern bestimmt vom traditionellem Hallo, Welt-Programm gehört. Diese Tradition werde ich weiterführen. 
 
-Schreibe dazu ein Zeile4 
+Schreibe dazu in Zeile4 
 
 ```
 schreiben ("Hallo, Welt" + nzeile)
