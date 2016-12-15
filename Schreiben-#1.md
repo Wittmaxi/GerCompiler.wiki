@@ -70,5 +70,3 @@ nzeile: fügt einen Zeilenumbruch ein.
 
 
 
-
-
