@@ -1,6 +1,6 @@
 #Teile und herrsche! (Divide et Impera)
 
--Dieser Spruch ist in der Informatik genauso wie "Daten sind erst existent, wenn sie dreimal gespeichert wurden".
+-Dieser Spruch ist in der Informatik genauso wichtig, wie "Daten sind erst existent, wenn sie dreimal gespeichert wurden".
 
 Aber was bedeutet er nur? Stelle dir vor, du musst einen Therm lösen. 
 
