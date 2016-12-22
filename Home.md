@@ -72,3 +72,15 @@ Nun wird alles heruntergeladen. Der Prozess dauert um die 30-50 Minuten. Danach 
 
 ACHTUNG: Dein USB-Stick mit Linux darf NICHT entfernt werden, bis der Computer heruntergefahren ist, da er sonst kaputt gehen kann (BZW die Dateien inkonsistent werden können.)
 
+#Compiler startklar machen
+
+Jetzt willst du natürlich sofort loslegen. Aber: da gibt es noch zwei Dinge:
+
+##1 Den Compiler ausführbar machen 
+
+Der Compiler und die Start-Datei muss ausführbar gemacht werden,  damit Linux sie als Programme erkennt... 
+Dazu kannst du auf der Datei 'Compiler' rechtsklicken,  und 'Eigenschaften'  anklicken. Hier gehst du auf die Schaltfläche 'Rechte'. Hake den Punkt 'als Programm ausführen'  an,  und schliesse das Fenster.  Mache das gleiche für die Datei 'startCompiler. Sh'. 
+
+##den Compiler starten
+
+Damit der Compiler richtig startet,  musst du ihn mit der Datei 'startCompiler. Sh'  starten,  sonst wird nicht alles benötigte hecuntergeladen.   
